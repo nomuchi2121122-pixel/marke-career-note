@@ -2,7 +2,7 @@
 title: "ウェブ解析士は意味ない？費用・試験内容・学習時間と、取って役立つ人の特徴"
 description: "ウェブ解析士の費用は講座なしで22,000円、講座ありで33,000円（税込）。試験はオンラインの4択60問です。公式情報をもとに、試験内容・学習時間と「意味ない」と言われる理由、役立つ人の特徴を整理しました。"
 pubDate: 2026-11-20
-updatedDate: 2026-11-20
+updatedDate: 2026-12-12
 category: "スクール"
 draft: false
 hasAffiliate: true
@@ -91,7 +91,7 @@ sources:
 
 - 例：「ウェブ解析士の学習で学んだKPI設計の考え方を使い、個人ブログの目標と指標を設定。3か月間の数値の変化と改善内容をまとめた」
 
-職務経歴書の書き方は[未経験からWebマーケターへの職務経歴書の記事](/articles/web-marketer-career-change-resume/)で詳しく解説しています。資格よりも実践的な課題やフィードバックを重視したい場合は、[Webマーケティングスクールの選び方](/articles/how-to-choose-webmarketing-school/)も参考にしてください。
+職務経歴書の書き方は[未経験からWebマーケターへの職務経歴書の記事](/articles/web-marketer-career-change-resume/)で詳しく解説しています。資格よりも実践的な課題やフィードバックを重視したい場合は、[Webマーケティングスクールの選び方](/articles/how-to-choose-webmarketing-school/)も参考にしてください。広告運用の仕事に近い資格（Google広告・Yahoo!広告・Metaの認定資格）と比べたい場合は、[広告運用の資格の比較](/articles/ad-operations-certification/)をご覧ください。
 
 ## よくある質問
 
